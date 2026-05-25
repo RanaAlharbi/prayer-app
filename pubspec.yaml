@@ -1,0 +1,78 @@
+name: prayer_app
+description: "A comprehensive Islamic prayer app with clean architecture and Firebase"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+
+  # Dependency Injection
+  get_it: ^7.7.0
+
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  google_sign_in: ^6.2.1
+
+  # Prayer Times & Qibla Calculation (offline)
+  adhan: ^2.0.0+1
+
+  # Location Services
+  geolocator: ^13.0.1
+
+  # Compass Sensor
+  flutter_compass: ^0.8.0
+
+  # Functional Programming (Either type)
+  fpdart: ^1.1.0
+
+  # Local Storage
+  shared_preferences: ^2.3.2
+
+  # Date Formatting
+  intl: ^0.20.2
+
+  # HTTP client
+  http: ^1.2.0
+
+  # Push notifications
+  onesignal_flutter: ^5.0.0
+
+  # Animated Bottom Navigation Bar
+  animated_bottom_navigation_bar: ^1.4.0
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#8B5CF6"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/icon/

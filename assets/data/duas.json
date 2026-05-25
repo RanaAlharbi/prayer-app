@@ -1,0 +1,162 @@
+[
+  {
+    "id": "morning_1",
+    "category": "Morning Azkar",
+    "category_arabic": "أذكار الصباح",
+    "arabic": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ",
+    "transliteration": "Asbahna wa asbahal mulku lillah, walhamdu lillah, la ilaha illallahu wahdahu la shareeka lah",
+    "translation": "We have entered the morning and at this very time the whole kingdom belongs to Allah. Praise is to Allah. None has the right to be worshipped except Allah, alone, without partner.",
+    "source": "Abu Dawud 4:317",
+    "order": 1
+  },
+  {
+    "id": "morning_2",
+    "category": "Morning Azkar",
+    "category_arabic": "أذكار الصباح",
+    "arabic": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ",
+    "transliteration": "Allahumma bika asbahna, wa bika amsayna, wa bika nahya, wa bika namutu, wa ilaykan nushur",
+    "translation": "O Allah, by You we enter the morning and by You we enter the evening, by You we live and by You we die, and to You is the resurrection.",
+    "source": "At-Tirmidhi 5:466",
+    "order": 2
+  },
+  {
+    "id": "morning_3",
+    "category": "Morning Azkar",
+    "category_arabic": "أذكار الصباح",
+    "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+    "transliteration": "Subhanallahi wa bihamdihi",
+    "translation": "Glory be to Allah and I praise Him. (Recite 100 times in the morning)",
+    "source": "Muslim 4:2071",
+    "order": 3
+  },
+  {
+    "id": "morning_4",
+    "category": "Morning Azkar",
+    "category_arabic": "أذكار الصباح",
+    "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ، اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
+    "transliteration": "A'udhu billahi minash shaytanir rajim. Allahu la ilaha illa huwal hayyul qayyum",
+    "translation": "I seek refuge in Allah from the accursed Satan. Allah – there is no deity except Him, the Ever-Living, the Sustainer of existence. (Ayatul Kursi)",
+    "source": "Al-Baqarah 2:255",
+    "order": 4
+  },
+  {
+    "id": "evening_1",
+    "category": "Evening Azkar",
+    "category_arabic": "أذكار المساء",
+    "arabic": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ",
+    "transliteration": "Amsayna wa amsal mulku lillah, walhamdu lillah, la ilaha illallahu wahdahu la shareeka lah",
+    "translation": "We have entered the evening and at this very time the whole kingdom belongs to Allah. Praise is to Allah. None has the right to be worshipped except Allah, alone, without partner.",
+    "source": "Abu Dawud 4:317",
+    "order": 1
+  },
+  {
+    "id": "evening_2",
+    "category": "Evening Azkar",
+    "category_arabic": "أذكار المساء",
+    "arabic": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ",
+    "transliteration": "Allahumma anta rabbi la ilaha illa ant, khalaqtani wa ana abduk",
+    "translation": "O Allah, You are my Lord, none has the right to be worshipped except You, You created me and I am Your servant. (Sayyidul Istighfar)",
+    "source": "Al-Bukhari 8:318",
+    "order": 2
+  },
+  {
+    "id": "evening_3",
+    "category": "Evening Azkar",
+    "category_arabic": "أذكار المساء",
+    "arabic": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+    "transliteration": "Bismillahil ladhi la yadurru ma'asmihi shay'un fil ardi wa la fis sama'i wa huwas sami'ul alim",
+    "translation": "In the name of Allah with Whose name nothing can harm on earth or in heaven, and He is the All-Hearing, All-Knowing. (3 times)",
+    "source": "Abu Dawud, At-Tirmidhi",
+    "order": 3
+  },
+  {
+    "id": "after_prayer_1",
+    "category": "After Prayer",
+    "category_arabic": "أذكار بعد الصلاة",
+    "arabic": "أَسْتَغْفِرُ اللَّهَ",
+    "transliteration": "Astaghfirullah",
+    "translation": "I seek forgiveness from Allah. (Say 3 times after each obligatory prayer)",
+    "source": "Muslim 1:591",
+    "order": 1
+  },
+  {
+    "id": "after_prayer_2",
+    "category": "After Prayer",
+    "category_arabic": "أذكار بعد الصلاة",
+    "arabic": "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+    "transliteration": "Allahumma antas salam wa minkas salam, tabarakta ya dhal jalali wal ikram",
+    "translation": "O Allah, You are Peace and from You comes peace. Blessed are You, O Owner of majesty and honour.",
+    "source": "Muslim 1:591",
+    "order": 2
+  },
+  {
+    "id": "after_prayer_3",
+    "category": "After Prayer",
+    "category_arabic": "أذكار بعد الصلاة",
+    "arabic": "سُبْحَانَ اللَّهِ (33) الْحَمْدُ لِلَّهِ (33) اللَّهُ أَكْبَرُ (33)",
+    "transliteration": "Subhanallah (33) Alhamdulillah (33) Allahu Akbar (33)",
+    "translation": "Glory be to Allah (33 times), Praise be to Allah (33 times), Allah is the Greatest (33 times).",
+    "source": "Muslim 1:596",
+    "order": 3
+  },
+  {
+    "id": "sleep_1",
+    "category": "Sleep & Wake",
+    "category_arabic": "أذكار النوم والاستيقاظ",
+    "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+    "transliteration": "Bismika Allahumma amutu wa ahya",
+    "translation": "In Your name O Allah, I die and I live. (Before sleeping)",
+    "source": "Al-Bukhari 11:113",
+    "order": 1
+  },
+  {
+    "id": "sleep_2",
+    "category": "Sleep & Wake",
+    "category_arabic": "أذكار النوم والاستيقاظ",
+    "arabic": "اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ",
+    "transliteration": "Allahumma qini adhabaka yawma tab'athu ibadak",
+    "translation": "O Allah, protect me from Your punishment on the day You resurrect Your servants. (3 times before sleeping)",
+    "source": "Abu Dawud 4:311",
+    "order": 2
+  },
+  {
+    "id": "sleep_3",
+    "category": "Sleep & Wake",
+    "category_arabic": "أذكار النوم والاستيقاظ",
+    "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+    "transliteration": "Alhamdulillahil ladhi ahyana ba'da ma amatana wa ilayhin nushur",
+    "translation": "Praise is to Allah Who gives us life after He has caused us to die and to Him is the return. (Upon waking)",
+    "source": "Al-Bukhari 11:113",
+    "order": 3
+  },
+  {
+    "id": "daily_1",
+    "category": "Daily Supplications",
+    "category_arabic": "أدعية يومية",
+    "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+    "transliteration": "Rabbana atina fid dunya hasanatan wa fil akhirati hasanatan wa qina adhabannar",
+    "translation": "Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.",
+    "source": "Al-Baqarah 2:201",
+    "order": 1
+  },
+  {
+    "id": "daily_2",
+    "category": "Daily Supplications",
+    "category_arabic": "أدعية يومية",
+    "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
+    "transliteration": "Allahumma inni as'alukal afwa wal afiyata fid dunya wal akhirah",
+    "translation": "O Allah, I ask You for pardon and well-being in this life and the next.",
+    "source": "Ibn Majah 2:1273",
+    "order": 2
+  },
+  {
+    "id": "daily_3",
+    "category": "Daily Supplications",
+    "category_arabic": "أدعية يومية",
+    "arabic": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ، دِقَّهُ وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ",
+    "transliteration": "Allahummaghfir li dhanbi kullahu, diqqahu wa jillahu, wa awwalahu wa akhirah",
+    "translation": "O Allah, forgive me all my sins, great and small, the first and the last.",
+    "source": "Muslim 1:350",
+    "order": 3
+  }
+]
